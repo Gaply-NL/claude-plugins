@@ -36,8 +36,8 @@ momenten waarop je op Gaply wacht.
    Zet ook het veld Vermelding van Gaply: "zichtbaar" (standaard) of "op de
    achtergrond" voor partners met wie dat is afgesproken.
 3. **Prijzen**: `config/prijslijst.md` beschrijft wat de partner aan Gaply
-   betaalt: de publieke pakketprijs van gaply.nl, zonder partnerkorting, met
-   de setup per project in overleg met Gaply. De partner bepaalt zelf zijn
+   betaalt: de publieke pakketprijs van gaply.nl (20% korting bij een
+   afspraak van 12 maanden), met de setup per project in overleg met Gaply. De partner bepaalt zelf zijn
    prijs richting de eindklant. Het bestand wordt door Gaply beheerd; de
    partner past het niet aan.
 

@@ -6,8 +6,10 @@ bedragen exclusief btw.
 ## Het partnermodel
 
 Een partner betaalt Gaply de **publieke pakketprijs** die ook op
-[gaply.nl/prijzen](https://gaply.nl/prijzen) staat. Er is geen
-partnerkorting. De partner bepaalt **zelf** zijn prijs richting de
+[gaply.nl/prijzen](https://gaply.nl/prijzen) staat, met dezelfde korting bij
+een afspraak van 12 maanden als elke andere klant; daarbovenop is er geen
+korting. Het partnervoordeel zit in de MCP-koppeling, die Gaply voor partners
+op alle projecten openzet (normaal alleen in Enterprise). De partner bepaalt **zelf** zijn prijs richting de
 eindklant: Gaply is voor de partner een platform waarmee hij zijn eigen
 dienstverlening en advieswerk levert. Gaply factureert de partner; de partner
 factureert de eindklant.
@@ -36,8 +38,9 @@ scope) en het aantal zoekopdrachten per maand.
   en het beheer van de zoekwidget.
 - Als partner werk je via de MCP-koppeling met de Partnerrol; die toegang
   hoort bij het partnerpakket, ongeacht welk pakket de eindklant heeft.
-- gaply.nl toont naast de maandprijs ook een prijs met korting bij jaarlijkse
-  betaling. Of die voor een project geldt, staat in het aanvraagformulier.
+- Ligt er een afspraak van 12 maanden vast, dan geldt 20% korting op de
+  pakketprijs (de jaarprijs op gaply.nl). Wat er voor een project geldt, staat
+  in het aanvraagformulier.
 - Wijken de prijzen op gaply.nl af van deze lijst, dan gelden die op gaply.nl.
   Meld het verschil aan info@gaply.nl.
 

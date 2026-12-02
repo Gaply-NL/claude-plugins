@@ -11,7 +11,8 @@ prijslijst-/beleidswijzigingen, PATCH bij tekstuele fixes.
 - **Partnermodel in de prijzen.** `config/prijslijst.md` beschrijft nu wat
   de partner aan Gaply betaalt: de publieke pakketprijs van gaply.nl
   (Starter, Growing, Enterprise, Custom, met dezelfde paginagrenzen als op de
-  site), zonder partnerkorting. De partner bepaalt zelf zijn prijs richting
+  site), met 20% korting bij een afspraak van 12 maanden en verder geen
+  korting; het partnervoordeel is de MCP-koppeling op alle projecten. De partner bepaalt zelf zijn prijs richting
   de eindklant. Een eenmalige setup van Gaply wordt per project met Gaply
   afgesproken; een kortere looptijd dan 12 maanden (bijvoorbeeld een pilot)
   alleen met instemming van Gaply.
