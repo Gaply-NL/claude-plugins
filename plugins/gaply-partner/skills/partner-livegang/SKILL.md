@@ -35,8 +35,10 @@ Loop deze punten na en benoem expliciet wat nog openstaat:
    beheerder, tagmanager-beheerder, kantoor-IP's, livegang-datum). Gaply
    gebruikt die velden bij de uitvoering; onvolledig betekent dat de
    livegang niet start.
-2. Focusgebieden staan op test, zijn doorgerekend (`list_lenses`:
-   lastRefreshedAt gevuld) en met de klant besproken.
+2. Het vraagbeeld uit de nulmeting (deel B van `partner-nulmeting`) is met
+   de klant besproken. Focusgebieden zijn voor de livegang niet nodig. Heeft het project er al
+   een, dan staat die op test en is hij doorgerekend (`list_lenses`:
+   lastRefreshedAt gevuld).
 3. De grootste contentgaten van de startfase zijn geadresseerd of bewust
    geaccepteerd door de klant.
 4. Proefondervindelijk getest: stel via `ask_chat` en `search_knowledge_base`

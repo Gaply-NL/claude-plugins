@@ -27,7 +27,7 @@ en de verwerkersovereenkomst kennen daarvoor een keuze "directe afname" of
 
 | Document | Hoe vaak | Wie tekent |
 |---|---|---|
-| **Aanvraagformulier** (order form) — scope, maandlicentie, setup, voorwaarden | **per project** (identifier `GAPLY-[jaar]-[KLANTCODE]-01`) | Gaply en de Afnemer (de partner; bij directe afname de eindklant) |
+| **Aanvraagformulier** (order form) — scope, pakket en maandlicentie, setup, looptijd, voorwaarden | **per project** (identifier `GAPLY-[jaar]-[KLANTCODE]-01`) | Gaply en de Afnemer (de partner; bij directe afname de eindklant) |
 | **Verwerkersovereenkomst** (DPA) — verplicht, onlosmakelijk onderdeel van het aanvraagformulier | **per project**, samen met het aanvraagformulier | Gaply en de Afnemer |
 | **Geheimhoudingsovereenkomst** (NDA) — dekt de hele samenwerking | **éénmalig per partner** (of per direct afnemende eindklant) | Gaply en de Afnemer |
 
@@ -42,7 +42,8 @@ een kortere meldtermijn bij een datalek), meld die dan bij de aanvraag — ze
 gelden dan ook voor Gaply.
 
 De partner tekent; de eindklant is bij afname via een partner geen partij.
-De partner factureert de eindklant, Gaply factureert de partner.
+De partner factureert de eindklant tegen zijn eigen prijs, Gaply factureert de
+partner de pakketprijs (zie `config/prijslijst.md`).
 
 ## Werkwijze
 
@@ -52,10 +53,15 @@ Haal uit de offerte en het akkoord:
 
 - eindklant: naam, website/domein, klantcode-voorstel (kort, hoofdletters);
 - offertereferentie (kenmerk, titel, datum) en de **datum van het akkoord**;
-- gekozen scope-variant met korte omschrijving, URL-omvang (bijv. "±600"),
-  focusgebieden voor zover al bekend (anders "n.t.b. bij intake");
-- maandlicentie en setupbedrag exact zoals in de offerte (uit de vaste
-  prijslijst; nooit zelf afronden of "corrigeren");
+- gekozen scope-variant met korte omschrijving en omvang in pagina's (bijv.
+  "±600");
+- het Gaply-pakket dat bij die omvang hoort (`config/prijslijst.md`) met de
+  pakketprijs per maand. Dat is wat de partner aan Gaply betaalt, niet de
+  prijs uit de offerte aan de eindklant; die prijs hoort niet in de aanvraag;
+- de setup die met Gaply voor dit project is afgesproken, of "nog af te
+  spreken" als dat nog niet is gebeurd (nooit zelf een bedrag invullen);
+- een afwijkende looptijd (bijvoorbeeld een pilot) alleen als Gaply daar al
+  mee heeft ingestemd;
 - gewenste startdatum (default: eerste van de komende maand, "of eerder bij
   toegang");
 - de tekenbevoegde van de partner (naam, functie, e-mail) en KvK-nummer en

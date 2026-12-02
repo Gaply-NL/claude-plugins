@@ -5,6 +5,46 @@ Alle wijzigingen aan deze plugin worden hier bijgehouden. Versies volgen
 hun werkwijze moeten aanpassen, MINOR bij nieuwe of gewijzigde skills en
 prijslijst-/beleidswijzigingen, PATCH bij tekstuele fixes.
 
+## [1.3.0] — 2026-12-02
+
+### Gewijzigd
+- **Partnermodel in de prijzen.** `config/prijslijst.md` beschrijft nu wat
+  de partner aan Gaply betaalt: de publieke pakketprijs van gaply.nl
+  (Starter, Growing, Enterprise, Custom, met dezelfde paginagrenzen als op de
+  site), zonder partnerkorting. De partner bepaalt zelf zijn prijs richting
+  de eindklant. Een eenmalige setup van Gaply wordt per project met Gaply
+  afgesproken; een kortere looptijd dan 12 maanden (bijvoorbeeld een pilot)
+  alleen met instemming van Gaply.
+  - `partner-offerte`: de offerte bevat de prijzen van de partner, die de
+    gebruiker per variant opgeeft. De skill laat per variant zien welk
+    Gaply-pakket erbij hoort, zodat de partner weet wat hij zelf betaalt.
+  - `partner-contract`: de aanvraag aan Gaply noemt het pakket met de
+    pakketprijs, de afgesproken setup (of "nog af te spreken") en een
+    eventueel afgesproken afwijkende looptijd, niet de eindklantprijs. De
+    vraag naar focusgebieden is weg.
+- **`partner-rapportage` herschreven**, gelijk aan de maandrapportage die
+  Gaply zelf voor directe klanten maakt:
+  - op basis van de Inzichten (onderwerpen en vraagclusters); focusgebieden,
+    KB-dekking en AI-zichtbaarheid per focusgebied horen niet meer in de
+    maandrapportage;
+  - antwoordkwaliteit alleen over beoordeelde vraagclusters, met de
+    standaarddrempels van de omgeving, met vaste rekenregels en één
+    kerncijfer voor de antwoordkwaliteit;
+  - de meest gestelde vraagclusters in plaats van losse topvragen;
+  - het rapport is een PDF met het echte logo van de eindklant (ingebed),
+    de klant krijgt nooit het HTML-bestand;
+  - de contentroadmap is werkvoorraad voor de partner en staat niet meer
+    volledig in het klantrapport; de klant ziet de korte lijst "Waar nog een
+    goed antwoord ontbreekt";
+  - een vaste opbouw voor de begeleidende mail.
+- **`partner-nulmeting`**: het startrapport is een PDF met het echte logo,
+  en de vraag-nulmeting gebruikt de standaarddrempels van de omgeving.
+- **`partner-focusgebieden`**: cijfers van een focusgebied bespreek je apart
+  met de klant, niet in de maandrapportage.
+- **`partner-livegang`**: focusgebieden zijn geen voorwaarde meer voor de
+  livegang; wel moet het vraagbeeld uit de nulmeting met de klant besproken
+  zijn.
+
 ## [1.2.0] — 2026-11-10
 
 ### Toegevoegd

@@ -176,9 +176,11 @@ Google en de verdeling van de vraagclusters:
 | none | nog niet beoordeeld |
 
 Rapporteer `none` als "nog niet beoordeeld" en tel het nergens bij op.
-Noteer welke drempels zijn toegepast (`appliedMinVisitorOccurrences`,
-`appliedMinImpressions`). Een latere meting is alleen vergelijkbaar met
-dezelfde drempels.
+Gebruik de standaarddrempels van de omgeving (geef geen
+`minVisitorOccurrences` of `minImpressions` mee), net als de maandrapportage,
+zodat de cijfers gelijk zijn aan wat in de app staat. Noteer welke drempels
+zijn toegepast (`appliedMinVisitorOccurrences`, `appliedMinImpressions`); een
+latere meting is alleen vergelijkbaar met dezelfde drempels.
 
 ### B2. Per onderwerp
 
@@ -220,12 +222,15 @@ naar terugverwijzen.
 Eén rapport in twee stappen. Je levert het eerst met alleen deel A, zodat je
 het direct kunt gebruiken, en vult het na de inrichting aan met deel B.
 
-- **Vorm:** HTML, print-klaar op A4, in de huisstijl van de eindklant met de
-  partner als afzender, op dezelfde manier als `partner-rapportage`.
-  Bestandsnaam `<klant>-nulmeting-<maand>-<jaar>.html`.
+- **Vorm:** een PDF op A4, in de huisstijl van de eindklant met de partner
+  als afzender. Bouw en controleer hem op dezelfde manier als
+  `partner-rapportage` (HTML print-klaar maken, met Chrome headless naar PDF,
+  pagina's nakijken). De klant krijgt alleen de PDF. Bestandsnaam
+  `<Klantnaam> nulmeting <maand> <jaar>.pdf`.
 - **Huisstijl:** merkkleur en logo uit de projectcontext
   (`get_project_context`) als die er al zijn, anders van de website van de
-  klant. De afzender en de vermelding van Gaply volgen
+  klant. Gebruik het echte logo uit de header van de klantsite, ingebed als
+  data-URI (zie `partner-rapportage`, stap 0). De afzender en de vermelding van Gaply volgen
   `config/branding.md`.
 - **Secties, in volgorde:** kop (klantlogo, afzender, datum); in het kort
   (vier of vijf zinnen); de techniek: wat goed staat en wat aandacht vraagt

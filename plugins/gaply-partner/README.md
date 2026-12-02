@@ -15,12 +15,12 @@ momenten waarop je op Gaply wacht.
 | Skill | Wanneer |
 |---|---|
 | partner-start | Wegwijzer: waar staat de klant, welke skill is nu aan zet |
-| partner-offerte | Offerte-PDF in partnerhuisstijl op de vaste Gaply-prijslijst |
+| partner-offerte | Offerte-PDF in partnerhuisstijl, met de eigen prijzen van de partner en het bijbehorende Gaply-pakket |
 | partner-nulmeting | Aan het begin: SEO-technische nulmeting van de site (deel A, tijdens de intake) en vraag-nulmeting uit Inzichten (deel B, na de oplevering), samen in één startrapport |
 | partner-contract | Na akkoord, vóór de intake: aanvraagformulier + verplichte verwerkersovereenkomst per project (en NDA per partner) aanvragen bij Gaply en de tekenronde bewaken |
 | partner-intake | Na de getekende contractset: de klantcontext invullen in de projectcontext van Gaply — live vragenlijst, validatierapport in de respons, seintje aan Gaply |
 | partner-contentvoorstellen | Van contentgat naar geplaatste, geverifieerde content, vanuit de vraagclusters in Inzichten |
-| partner-rapportage | Maandrapportage per eindklant, met vraagbeeld en roadmap per onderwerp uit Inzichten |
+| partner-rapportage | Maandrapportage per eindklant als PDF, op basis van onderwerpen en vraagclusters uit Inzichten, plus de contentroadmap als werkvoorraad |
 | partner-focusgebieden | Later en alleen waar nodig: de verdiepende gap-analyse op één onderwerp |
 | partner-livegang | Livegang voorbereiden en aanvragen — de uitvoering (sync, keys, widget) doet Gaply |
 | partner-beheer | Na livegang: golden set reviewen en voorstellen indienen, beheerinstructie voor de klant, verbetercadans |
@@ -35,8 +35,11 @@ momenten waarop je op Gaply wacht.
    afzender van de partner. Leg het partnerlogo als PNG naast dat bestand.
    Zet ook het veld Vermelding van Gaply: "zichtbaar" (standaard) of "op de
    achtergrond" voor partners met wie dat is afgesproken.
-3. **Prijslijst**: `config/prijslijst.md` is de vaste Gaply-prijslijst en
-   wordt door Gaply beheerd; de partner past die niet aan.
+3. **Prijzen**: `config/prijslijst.md` beschrijft wat de partner aan Gaply
+   betaalt: de publieke pakketprijs van gaply.nl, zonder partnerkorting, met
+   de setup per project in overleg met Gaply. De partner bepaalt zelf zijn
+   prijs richting de eindklant. Het bestand wordt door Gaply beheerd; de
+   partner past het niet aan.
 
 ## Rolverdeling (belangrijk voor de agent)
 
