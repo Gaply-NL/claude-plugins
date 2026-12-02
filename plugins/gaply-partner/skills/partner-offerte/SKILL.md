@@ -2,8 +2,9 @@
 name: partner-offerte
 description: >-
   Genereert een beknopte, professionele Gaply-offerte-PDF (max 3 A4) in de
-  huisstijl van de partner, op de vaste Gaply-prijslijst: sitemap-analyse,
-  scope-varianten A/B/C en investeringstabel. Gebruik deze skill ALTIJD bij een
+  huisstijl van de partner, met de eigen prijzen van de partner en het
+  bijbehorende Gaply-pakket: sitemap-analyse, scope-varianten A/B/C en
+  investeringstabel. Gebruik deze skill ALTIJD bij een
   offerte, prijsvoorstel, voorstel of "plan voor [klant]" voor een
   Gaply-implementatie — ook als het woord "offerte" niet valt, bijvoorbeeld
   "maak een voorstel voor [domein] op basis van deze gesprekken" of "maak er
@@ -21,10 +22,14 @@ lengte en detailniveau.
 
 ## Twee harde regels
 
-1. **Prijzen komen UITSLUITEND uit `config/prijslijst.md`** (in de map config
-   van deze plugin). Dit is de vaste Gaply-prijslijst; wijk niet af en geef
-   geen korting zonder schriftelijk akkoord van Gaply. Laat de gebruiker de
-   definitieve bedragen altijd bevestigen voordat je genereert.
+1. **De prijzen in de offerte zijn de prijzen van de partner.** De partner
+   bepaalt zelf wat de eindklant betaalt; vraag de gebruiker per variant om
+   de maandprijs en een eventuele eenmalige prijs, en verzin of reken die
+   nooit zelf uit. Wat de partner aan Gaply betaalt, staat in
+   `config/prijslijst.md` (de publieke pakketprijs, setup per project in
+   overleg met Gaply). Dat bedrag komt niet in de offerte, tenzij de
+   gebruiker dat uitdrukkelijk wil. Laat de gebruiker de definitieve bedragen
+   altijd bevestigen voordat je genereert.
 2. **Branding komt uit `config/branding.md`.** De offerte gaat uit onder de
    naam van de partner; vul het `branding`-blok van de config-JSON met de
    kleuren en het logo uit dat bestand. Staat daar "INVULLEN", vraag de
@@ -62,10 +67,17 @@ noteer dat dan: het hoort in het startrapport en later in de intake.
 
 Drie varianten, oplopend in scope. A = kern (aanbevolen: laagdrempelig starten
 met de content waar de gebruikersvraag ligt), B = kern plus één logische
-uitbreiding, C = volledig. Prijs elke variant volgens de staffels in
-`config/prijslijst.md` op basis van het aantal URL's in scope. Prijzen moeten
-identiek zijn in sectie 6 (tabel) en sectie 7 (akkoord-bullets); het script
-leidt sectie 7 automatisch af, dus vul ze op één plek in.
+uitbreiding, C = volledig. Bepaal per variant op basis van het aantal pagina's
+in scope welk Gaply-pakket erbij hoort (`config/prijslijst.md`) en laat dat de
+gebruiker zien: zo weet de partner per variant wat hij zelf aan Gaply betaalt.
+Valt een variant op of rond een pakketgrens, of is het Custom, meld dan dat
+de partner dit eerst met Gaply afstemt. Vraag daarna de gebruiker om de
+prijzen die de partner per variant aan de eindklant rekent (maandprijs en een
+eventuele eenmalige prijs voor de implementatie). Een setup van Gaply is per
+project in overleg; laat de partner die bij Gaply navragen voordat de offerte
+definitief is. Prijzen moeten identiek zijn in sectie 6 (tabel) en sectie 7
+(akkoord-bullets); het script leidt sectie 7 automatisch af, dus vul ze op één
+plek in. Pas ook de tekst `investering.intro` aan op wat de partner levert.
 
 ### 4. Schrijf de config en genereer
 
@@ -106,7 +118,7 @@ partnerlogo.
 Render pagina's als PNG (`pdftoppm -png -r 60`) en bekijk ze: maximaal 3
 pagina's, geen verweesde koppen onderaan een pagina, tabellen netjes, beide
 logo's zichtbaar. Check dat de URL-aantallen optellen tot het sitemaptotaal en
-dat de prijzen exact uit de prijslijst-staffels komen. Lever de PDF op aan de
+dat de prijzen exact zijn wat de gebruiker heeft bevestigd. Lever de PDF op aan de
 gebruiker.
 
 ## Na akkoord
@@ -116,4 +128,5 @@ Wijs de gebruiker op de volgende stap: de contractset via de skill
 verwerkersovereenkomst (en éénmalig per partner de
 geheimhoudingsovereenkomst). Pas als die getekend is, volgt de intake via
 `partner-intake`, zodat Gaply de omgeving kan inrichten. Noteer de datum van
-het akkoord; die is bij de contractaanvraag en de intake verplicht.
+het akkoord en welk Gaply-pakket bij de gekozen variant hoort; die zijn bij de
+contractaanvraag en de intake verplicht.

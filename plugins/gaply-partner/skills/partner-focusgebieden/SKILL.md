@@ -33,6 +33,11 @@ Is geen van de drie het geval, dan voegt een focusgebied niets toe aan wat
 Inzichten al laat zien. Welke focusgebieden er komen, volgt uit Inzichten;
 je bedenkt ze niet vooraf.
 
+De cijfers van een focusgebied (dekking, gaten, AI-zichtbaarheid) horen niet
+in de maandrapportage; die gaat over de Inzichten. Bespreek ze apart met de
+klant, in het overleg of in een eigen overzicht, en noem ze altijd per
+focusgebied, met de naam erbij.
+
 ## Voorbereiding (elke sessie)
 
 1. Los eerst de juiste id's op: `resolve_path` met de klantreferentie, of
